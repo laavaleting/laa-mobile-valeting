@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Laa Mobile Valeting</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #222;
+    }
+
+    nav {
+      background: #0b1320;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 8px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+      url("https://images.unsplash.com/photo-1607860108855-64acf2078ed9?q=80&w=1400&auto=format&fit=crop");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    header h1 {
+      font-size: 50px;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 20px;
+      max-width: 650px;
+      margin: 18px auto;
+    }
+
+    .button {
+      display: inline-block;
+      background: #0d6efd;
+      color: white;
+      padding: 15px 28px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 10px;
+    }
+
+    .whatsapp {
+      background: #25D366;
+    }
+
+    .section {
+      padding: 55px 20px;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      max-width: 650px;
+      margin: 0 auto 30px;
+      color: #555;
+      font-size: 17px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 22px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      color: #0d6efd;
+      font-size: 24px;
+    }
+
+    .price {
+      font-size: 28px;
+      font-weight: bold;
+      color: #0b1320;
+    }
+
+    .gallery {
+      display: grid;
+      gap: 15px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 18px;
+    }
+
+    form {
+      display: grid;
+      gap: 15px;
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    label {
+      text-align: left;
+      font-weight: bold;
+      color: #0b1320;
+      margin-top: 5px;
+    }
+
+    input, select, textarea {
+      padding: 15px;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      font-size: 16px;
+      width: 100%;
+    }
+
+    textarea {
+      height: 100px;
+    }
+
+    button {
+      background: #0d6efd;
+      color: white;
+      border: none;
+      padding: 15px;
+      border-radius: 50px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .booking-message {
+      display: none;
+      background: #e8fff1;
+      color: #146c43;
+      padding: 18px;
+      border-radius: 12px;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    .contact-box {
+      background: #0b1320;
+      color: white;
+      border-radius: 20px;
+      padding: 30px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    footer {
+      background: #050914;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    @media (min-width: 768px) {
+      .grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .gallery {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      header h1 {
+        font-size: 64px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#why">Why Us</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#booking">Booking</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Laa Mobile Valeting</h1>
+    <p>Professional mobile car valeting at your home or workplace.</p>
+
+    <a class="button" href="#booking">Book Now</a>
+    <a class="button whatsapp" href="https://wa.me/447123456789">WhatsApp</a>
+  </header>
+
+  <section class="section" id="services">
+    <h2>Our Services</h2>
+    <p class="section-subtitle">Choose the perfect valet package for your vehicle.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Mini Valet</h3>
+        <p>Exterior wash, wheels, windows and quick interior vacuum.</p>
+        <p class="price">From £25</p>
+      </div>
+
+      <div class="card">
+        <h3>Full Valet</h3>
+        <p>Full exterior wash, interior clean, dashboard polish and vacuum.</p>
+        <p class="price">From £60</p>
+      </div>
+
+      <div class="card">
+        <h3>Premium Detail</h3>
+        <p>Deep clean, polish, wax protection and full interior detailing.</p>
+        <p class="price">From £120</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="why">
+    <h2>Why Choose Us?</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>🚗 Mobile Service</h3>
+        <p>We come to your home or workplace.</p>
+      </div>
+
+      <div class="card">
+        <h3>⭐ Quality Finish</h3>
+        <p>Professional products and attention to detail.</p>
+      </div>
+
+      <div class="card">
+        <h3>💷 Fair Prices</h3>
+        <p>Affordable packages for every customer.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <h2>Our Work</h2>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1000&auto=format&fit=crop">
+      <img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?q=80&w=1000&auto=format&fit=crop">
+      <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?q=80&w=1000&auto=format&fit=crop">
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Customer Reviews</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>⭐⭐⭐⭐⭐</h3>
+        <p>"Amazing service. My car looks brand new again!"</p>
+        <strong>- James</strong>
+      </div>
+
+      <div class="card">
+        <h3>⭐⭐⭐⭐⭐</h3>
+        <p>"Very professional, friendly and arrived on time."</p>
+        <strong>- Sarah</strong>
+      </div>
+
+      <div class="card">
+        <h3>⭐⭐⭐⭐⭐</h3>
+        <p>"Great price and excellent finish. Highly recommend."</p>
+        <strong>- Ahmed</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="booking">
+    <h2>Book Your Valet</h2>
+    <p class="section-subtitle">
+      Choose your service, date and time. We will contact you to confirm your booking.
+    </p>
+
+    <form onsubmit="sendBooking(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required>
+      <input type="text" id="address" placeholder="Your Address / Area" required>
+      <input type="text" id="car" placeholder="Car Model" required>
+
+      <select id="service" required>
+        <option value="">Choose Service</option>
+        <option>Mini Valet - From £25</option>
+        <option>Full Valet - From £60</option>
+        <option>Premium Detail - From £120</option>
+      </select>
+
+      <label>Select Booking Date</label>
+      <input type="date" id="date" required>
+
+      <label>Select Booking Time</label>
+      <input type="time" id="time" required>
+
+      <textarea id="message" placeholder="Extra details, car condition, parking info or special request"></textarea>
+
+      <button type="submit">Send Booking Request</button>
+
+      <div class="booking-message" id="bookingMessage">
+        Booking request received. WhatsApp will open now.
+      </div>
+    </form>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="contact-box">
+      <h2>Contact Laa Mobile Valeting</h2>
+
+      <p>📞 07123 456789</p>
+      <p>📍 Liverpool and nearby areas</p>
+      <p>⏰ Available Monday - Saturday</p>
+
+      <a class="button" href="tel:07123456789">Call Now</a>
+      <a class="button whatsapp" href="https://wa.me/447123456789">WhatsApp Us</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Laa Mobile Valeting. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function sendBooking(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value;
+      const phone = document.getElementById("phone").value;
+      const address = document.getElementById("address").value;
+      const car = document.getElementById("car").value;
+      const service = document.getElementById("service").value;
+      const date = document.getElementById("date").value;
+      const time = document.getElementById("time").value;
+      const message = document.getElementById("message").value;
+
+      const bookingText =
+        "New Booking Request:%0A%0A" +
+        "Name: " + name + "%0A" +
+        "Phone: " + phone + "%0A" +
+        "Address: " + address + "%0A" +
+        "Car: " + car + "%0A" +
+        "Service: " + service + "%0A" +
+        "Date: " + date + "%0A" +
+        "Time: " + time + "%0A" +
+        "Extra Details: " + message;
+
+      document.getElementById("bookingMessage").style.display = "block";
+
+      window.open("https://wa.me/447123456789?text=" + bookingText, "_blank");
+    }
+  </script>
+
+</body>
+</html>
